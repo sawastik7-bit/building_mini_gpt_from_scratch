@@ -24,12 +24,12 @@ export function initializeWeights(inputDim, outputDim) {
     return weights;
 }
 
-const embeddingDim = 4;
+const embeddingDim =64;
 
 const WQ = initializeWeights(embeddingDim, embeddingDim);
 const WK = initializeWeights(embeddingDim, embeddingDim);
 const WV = initializeWeights(embeddingDim, embeddingDim);
-const WO = initializeWeights(embeddingDim, embeddingDim);
+
 
 
 // 2. Matrix multiplication

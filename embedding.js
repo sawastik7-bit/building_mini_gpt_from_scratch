@@ -1,7 +1,7 @@
 
 
 
-function initializeEmbeddings(vocab_size,embedding_dim){
+function initializeEmbeddings(vocab_size,embedding_dim=64){
     const embeddings=[];
 
     for(let i=0;i<vocab_size;i++){
@@ -21,7 +21,7 @@ return embeddings;
 
 
 
-function initializePositionEmbeddings(sequenceLength, embeddingDim) {
+function initializePositionEmbeddings(sequenceLength, embeddingDim=64) {
     const positionEmbeddings = [];
 
     for (let i = 0; i < sequenceLength; i++) {

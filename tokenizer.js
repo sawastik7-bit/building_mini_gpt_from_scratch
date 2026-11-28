@@ -1,4 +1,5 @@
 
+
 let vocabulary = new Set();
 let merges = [];
 
@@ -43,7 +44,7 @@ function countPairs(tokenizedText) {
 }
 
 
-// STEP 3: Find the most frequent adjacent pair.
+// // STEP 3: Find the most frequent adjacent pair.
 function getMostFrequentPair(pairCounts) {
     let bestPair = null;
     let maxCount = 0;
@@ -66,7 +67,7 @@ function getMostFrequentPair(pairCounts) {
 }
 
 
-// STEP 4: Merge the selected pair throughout the sequence.
+// // STEP 4: Merge the selected pair throughout the sequence.
 function mergePair(tokenizedText, pair) {
     let mergedTokens = [];
 
@@ -88,7 +89,7 @@ function mergePair(tokenizedText, pair) {
 }
 
 
-// STEP 5: Initialize all 256 possible byte tokens.
+// // STEP 5: Initialize all 256 possible byte tokens.
 function initializeByteVocabulary() {
     vocabulary.clear();
 
@@ -99,7 +100,7 @@ function initializeByteVocabulary() {
 }
 
 
-// STEP 6: Train BPE.
+// // STEP 6: Train BPE.
 function train(rawText, numberOfIterations) {
     initializeByteVocabulary();
     merges = [];
@@ -218,3 +219,13 @@ let encoded_result = encode(new_sentence, tokenToId);
 
 console.log("New sentence:", new_sentence);
 console.log("Encoded result:", encoded_result);
+
+
+
+
+
+
+
+
+
+;
